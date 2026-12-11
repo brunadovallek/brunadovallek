@@ -1,18 +1,23 @@
  
 <div align="center">
 
-<!-- BANNER ANIMADO -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:6c3cff,100:ff4da6&height=220&section=header&text=BRUNA%20DOVALLE&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Fashion%20Designer&descAlignY=58&descSize=17&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:6c3cff,100:ff4da6&height=200&section=header&text=BRUNA%20DOVALLE&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20FASHION%20DESIGNER&descAlignY=60&descSize=15&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Hello%2C+world!+%F0%9F%91%8B;Transformando+ideias+em+c%C3%B3digo;Desenvolvendo+experi%C3%AAncias+digitais;Code+%2B+Creativity+%2B+Fashion+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Code+%2B+Creativity+%2B+Fashion;Transformando+ideias+em+realidade;Building+digital+experiences+%E2%9C%A8" alt="Animação de apresentação" />
 
 <br/>
 
 **Criatividade que veste ideias. Tecnologia que transforma possibilidades.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU-USUARIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6c3cff?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-ff4da6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
+<a href="https://github.com/SEU-USUARIO">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-6c3cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:SEU-EMAIL">
+<img src="https://img.shields.io/badge/Email-ff4da6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 </div>
 
@@ -20,76 +25,74 @@
 
 ## ✨ Sobre mim | About me
 
+Olá! Sou **Bruna Dovalle**, desenvolvedora Full Stack e estilista, apaixonada por unir tecnologia, criatividade e estética.
+
+Acredito que a programação e a moda possuem algo em comum: ambas permitem transformar ideias em experiências únicas.
+
+💻 Na tecnologia, desenvolvo soluções web e experiências digitais.
+
+🎨 Na moda, exploro criatividade, tendências, identidade visual e design.
+
+🚀 Meu objetivo é construir projetos que combinem funcionalidade, inovação e personalidade.
+
 ```javascript
-const brunaDovalle = {
-    name: "Bruna Dovalle",
-    roles: ["Full Stack Developer", "Fashion Designer"],
-    location: "Brasil 🇧🇷",
+const bruna = {
+  nome: "Bruna Dovalle",
+  profissao: ["Desenvolvedora Full Stack", "Estilista"],
+  pais: "Brasil 🇧🇷",
 
-    technologies: {
-        frontEnd: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "React"],
-        backEnd: ["Node.js"],
-        database: ["SQL"],
-        tools: ["Git", "GitHub"]
-    },
+  tecnologias: {
+    frontend: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "React"],
+    backend: ["Node.js"],
+    database: ["SQL"],
+    ferramentas: ["Git", "GitHub"]
+  },
 
-    passions: [
-        "Tecnologia",
-        "Moda",
-        "Design",
-        "Inovação",
-        "Criatividade"
-    ],
+  interesses: [
+    "Desenvolvimento Web",
+    "UI/UX Design",
+    "Moda",
+    "Tecnologia",
+    "Inovação"
+  ],
 
-    mindset: "Transformar ideias em experiências extraordinárias."
+  objetivo: "Transformar criatividade em soluções digitais."
 };
 ```
 
-Sou **Bruna Dovalle**, desenvolvedora Full Stack e estilista, apaixonada por unir tecnologia, criatividade e estética para desenvolver soluções digitais.
+---
 
-Minha jornada combina dois universos que, embora diferentes, compartilham algo em comum: a capacidade de transformar ideias em realidade.
-
-Na tecnologia, trabalho com desenvolvimento web, criação de interfaces, aplicações e soluções que conectam funcionalidade e experiência do usuário.
-
-Na moda, encontro inspiração para explorar formas, cores, tendências e identidade visual.
-
-Acredito que desenvolver é também criar, experimentar e inovar. 🚀
-
-## 💻 Tech Stack | Minhas tecnologias
+## 💻 Tecnologias e ferramentas
 
 <div align="center">
 
-### Front-end
+**Front-end**
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react&theme=dark" alt="HTML CSS Bootstrap JavaScript React"/>
 
-### Back-end & Database
+**Back-end e Banco de Dados**
 
-<img src="https://skillicons.dev/icons?i=nodejs,mysql" />
+<img src="https://skillicons.dev/icons?i=nodejs,mysql&theme=dark" alt="Node.js e MySQL"/>
 
-### Ferramentas & Versionamento
+**Versionamento e ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
 
 </div>
 
 ---
 
-## 🎨 Além do código
+## 🎨 Technology meets Fashion
 
 <div align="center">
 
-<img width="48%" src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&auto=format&fit=crop&q=80" alt="Estética tecnológica e criatividade" />
-
-<img width="48%" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&auto=format&fit=crop&q=80" alt="Moda e design" />
+<img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=900&auto=format&fit=crop&q=80" width="80%" alt="Arte, criatividade e tecnologia"/>
 
 </div>
 
-**Technology meets Fashion.**
-
 A moda me inspira a pensar fora dos padrões. A programação me permite construir aquilo que imagino.
 
-Meu objetivo é explorar a interseção entre tecnologia, design e inovação, criando projetos que tenham não apenas funcionalidade, mas também identidade.
+Encontro na combinação desses universos uma forma de desenvolver projetos com identidade, personalidade e propósito.
 
 ---
 
@@ -97,19 +100,19 @@ Meu objetivo é explorar a interseção entre tecnologia, design e inovação, c
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&border_radius=15" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=midnight-purple&hide_border=true&border_radius=15" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=midnight-purple&hide_border=true" alt="Linguagens mais utilizadas"/>
 
-<br/>
+<br/><br/>
 
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=midnight-purple&hide_border=true&border_radius=15" />
+<img width="80%" src="https://streak-stats.demolab.com?user=SEU-USUARIO&theme=midnight-purple&hide_border=true" alt="Sequência de contribuições"/>
 
 </div>
 
 ---
 
-## 🚀 Minha filosofia
+## 🌟 Minha essência
 
 <div align="center">
 
@@ -127,19 +130,25 @@ Meu objetivo é explorar a interseção entre tecnologia, design e inovação, c
 
 ---
 
-## 📬 Vamos criar algo incrível?
+## 📬 Vamos nos conectar?
 
-Estou aberta a conexões, colaborações, projetos criativos e novas oportunidades!
+Estou aberta a novas conexões, colaborações, projetos criativos e oportunidades profissionais!
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/MEU_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU-USUARIO)
-[![LinkedIn](https://img.shields.io/badge/MEU_LINKEDIN-6c3cff?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-LINKEDIN)
-[![Gmail](https://img.shields.io/badge/FALE_COMIGO-ff4da6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
+<a href="https://github.com/SEU-USUARIO">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Meu GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-6c3cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"/>
+</a>
+<a href="mailto:SEU-EMAIL">
+<img src="https://img.shields.io/badge/Email-ff4da6?style=for-the-badge&logo=gmail&logoColor=white" alt="Meu e-mail"/>
+</a>
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:6c3cff,100:ff4da6&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:6c3cff,100:ff4da6&height=110&section=footer" alt="Rodapé decorativo"/>
 
 **Obrigada pela visita! 💜**
 
